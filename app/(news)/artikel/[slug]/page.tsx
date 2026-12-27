@@ -1,5 +1,5 @@
 import { Suspense } from 'react';
-import { notFound } from 'next/navigation';
+import { redirect } from 'next/navigation';
 import type { Metadata } from 'next';
 import { Clock, Tag } from 'lucide-react';
 import { Container } from '@/components/ui/container';
@@ -13,7 +13,6 @@ import { RelatedNews } from '@/components/news/related-news';
 import { Sidebar } from '@/components/news/sidebar';
 import { getCategory } from '@/data/categories';
 import { getArticleBySlug, getRelatedArticles } from '@/lib/get-articles';
-import { getNewsArticleBySlug } from '@/lib/gnews';
 import { getServerI18n } from '@/lib/i18n/server';
 import type { Article } from '@/lib/types';
 
@@ -23,7 +22,7 @@ interface ArticlePageProps {
 
 export async function generateMetadata({ params }: ArticlePageProps): Promise<Metadata> {
   const { slug } = await params;
-  const article = await getNewsArticleBySlug(slug, 'id', { enrich: false });
+  const article = await getArticleBySlug(slug, 'id', { enrich: false });
   if (!article) return {};
   return {
     title: article.title,
@@ -72,7 +71,10 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
   const { slug } = await params;
   const { lang, t } = await getServerI18n();
   const article = await getArticleBySlug(slug, lang);
-  if (!article) notFound();
+  // Artikel tidak ditemukan → kembali ke beranda, bukan halaman 404.
+  if (!article) redirect('/');
+  // Slug lama dengan hash yang sama diarahkan ke slug kanonis yang terkunci.
+  if (article.slug !== slug) redirect(`/artikel/${article.slug}`);
 
   const category = getCategory(article.category);
 

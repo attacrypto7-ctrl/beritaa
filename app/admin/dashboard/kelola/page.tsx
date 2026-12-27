@@ -31,6 +31,7 @@ async function loadArticles(): Promise<{
     const { data, error } = await supabase
       .from('articles')
       .select('id, title, category, published_at, source')
+      .eq('source', 'editorial')
       .order('published_at', { ascending: false, nullsFirst: false })
       .limit(100);
 

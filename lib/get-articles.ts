@@ -13,9 +13,9 @@ import {
   getNewsArticleBySlug,
   getNytMostPopularArticles,
   hasFullStory,
-  isNewsArticleSlug,
   isRoutableArticle,
   localizeArticles,
+  newsArticleHash,
   selectPublishableArticles,
   stripAntaraBoilerplate,
 } from '@/lib/gnews';
@@ -51,6 +51,14 @@ const ARTICLE_COLUMNS = [
   'is_featured',
 ].join(',');
 
+const STORED_COLUMNS = `${ARTICLE_COLUMNS},source,external_id`;
+
+/** Penanda baris feed di tabel `articles`: hanya `editorial` dan `api`. */
+const FEED_SOURCE = 'api';
+const FEED_META_TYPE = 'feed-meta';
+const STORED_ARTICLES_LIMIT = 500;
+const DETAIL_TRANSLATED_BLOCKS = 12;
+
 const CATEGORY_SLUGS = new Set<string>(categories.map((item) => item.slug));
 
 const DEFAULT_THUMBNAIL =
@@ -74,6 +82,17 @@ interface ArticleRow {
   tags: string[] | null;
   is_breaking: boolean | null;
   is_featured: boolean | null;
+}
+
+interface StoredArticleRow extends ArticleRow {
+  source: string | null;
+  external_id: string | null;
+}
+
+interface StoredFeedMeta {
+  sourceUrl?: string;
+  sourceName?: string;
+  contentLanguage?: string;
 }
 
 function parseContent(value: unknown): ArticleContent[] {
@@ -185,6 +204,126 @@ function mapArticleRow(row: ArticleRow): Article | null {
   };
 }
 
+/**
+ * Artikel feed (`source = 'api'`) menyimpan metadata asal-usul di blok pertama
+ * `content`, karena kolom `source` bertipe enum dan tidak punya kolom URL.
+ * Blok ini diabaikan `parseContent` sehingga tidak ikut dirender.
+ */
+function extractFeedMeta(value: unknown): StoredFeedMeta | null {
+  let parsed = value;
+
+  if (typeof parsed === 'string') {
+    try {
+      parsed = JSON.parse(parsed);
+    } catch {
+      return null;
+    }
+  }
+
+  if (!Array.isArray(parsed)) return null;
+
+  for (const item of parsed) {
+    if (!item || typeof item !== 'object') continue;
+    const block = item as Record<string, unknown>;
+    if (block.type !== FEED_META_TYPE) continue;
+
+    return {
+      sourceUrl: typeof block.sourceUrl === 'string' ? block.sourceUrl : undefined,
+      sourceName: typeof block.sourceName === 'string' ? block.sourceName : undefined,
+      contentLanguage:
+        typeof block.contentLanguage === 'string' ? block.contentLanguage : undefined,
+    };
+  }
+
+  return null;
+}
+
+/** Baris feed (`source = 'api'`) → Article, termasuk metadata asal berita. */
+function mapFeedRow(row: StoredArticleRow): Article | null {
+  if (
+    typeof row.id !== 'string' ||
+    typeof row.slug !== 'string' ||
+    typeof row.title !== 'string' ||
+    typeof row.published_at !== 'string' ||
+    !row.id.trim() ||
+    !row.title.trim() ||
+    !isValidArticleSlug(row.slug)
+  ) {
+    return null;
+  }
+
+  const category = row.category?.replace(/_/g, '-') as CategorySlug;
+  if (!CATEGORY_SLUGS.has(category)) return null;
+
+  const content = parseContent(row.content);
+  const excerpt = row.excerpt?.trim() || '';
+
+  if (content.length === 0 && excerpt) {
+    content.push({ type: 'paragraph', text: excerpt });
+  }
+
+  const meta = extractFeedMeta(row.content);
+  const tags = (row.tags ?? []).filter(
+    (tag): tag is string => typeof tag === 'string' && tag.length > 0,
+  );
+  const hash = newsArticleHash(row.slug) ?? row.external_id?.trim() ?? row.id;
+  const sourceName =
+    meta?.sourceName?.trim() || row.author_name?.trim() || 'Redaksi KABARLOKA';
+
+  return {
+    id: row.id,
+    slug: row.slug,
+    title: row.title,
+    excerpt,
+    content,
+    category,
+    author: {
+      id: `source-${hash}`,
+      name: row.author_name?.trim() || sourceName,
+      role: `Sumber: ${sourceName}`,
+      avatarUrl: '',
+    },
+    publishedAt: row.published_at,
+    readTime: estimateReadTime(content, excerpt),
+    thumbnailUrl: row.thumbnail_url?.trim() || '',
+    thumbnailAlt: row.thumbnail_hint?.trim() || row.title,
+    tags: tags.length > 0 ? tags : [category],
+    isBreaking: Boolean(row.is_breaking),
+    isFeatured: Boolean(row.is_featured),
+    sourceUrl: meta?.sourceUrl?.trim() || undefined,
+    sourceName,
+    contentLanguage: meta?.contentLanguage?.trim() || 'id',
+  };
+}
+
+/** Bentuk baris tabel `articles` untuk artikel feed. */
+function toFeedRow(article: Article, hash: string) {
+  return {
+    slug: article.slug,
+    title: article.title,
+    excerpt: article.excerpt || '',
+    content: [
+      {
+        type: FEED_META_TYPE,
+        sourceUrl: article.sourceUrl ?? '',
+        sourceName: article.sourceName ?? '',
+        contentLanguage: article.contentLanguage ?? 'id',
+      },
+      ...article.content,
+    ],
+    category: article.category,
+    author_name: article.author.name || article.sourceName || 'Redaksi KABARLOKA',
+    source: FEED_SOURCE,
+    external_id: hash,
+    thumbnail_url: article.thumbnailUrl || '',
+    thumbnail_hint: article.thumbnailAlt || article.title,
+    tags: article.tags.length > 0 ? article.tags : [article.category],
+    is_breaking: Boolean(article.isBreaking),
+    is_featured: Boolean(article.isFeatured),
+    published_at: article.publishedAt,
+  };
+}
+
 /** Artikel tulisan redaksi dari Supabase (kosong bila belum dikonfigurasi). */
 export async function getEditorialArticles(
   category?: CategorySlug,
@@ -196,6 +335,7 @@ export async function getEditorialArticles(
     const base = supabase
       .from('articles')
       .select(ARTICLE_COLUMNS)
+      .eq('source', 'editorial')
       .order('published_at', { ascending: false });
 
     const { data, error } = category
@@ -219,12 +359,206 @@ export async function getEditorialArticles(
   }
 }
 
+/**
+ * Seluruh artikel yang tersimpan permanen di Supabase: tulisan redaksi dan
+ * artikel feed yang pernah tampil.
+ */
+async function getStoredArticles(category?: CategorySlug): Promise<Article[]> {
+  if (!isSupabaseAdminConfigured()) return [];
+
+  try {
+    const supabase = createAdminClient();
+    const base = supabase
+      .from('articles')
+      .select(STORED_COLUMNS)
+      .order('published_at', { ascending: false })
+      .limit(STORED_ARTICLES_LIMIT);
+
+    const { data, error } = category
+      ? await base.eq('category', category)
+      : await base;
+
+    if (error) {
+      console.warn('[articles] Supabase fetch failed:', error.message);
+      return [];
+    }
+
+    return ((data ?? []) as unknown as StoredArticleRow[])
+      .map((row) =>
+        row.source === FEED_SOURCE ? mapFeedRow(row) : mapArticleRow(row),
+      )
+      .filter(
+        (article): article is Article =>
+          article !== null && isRoutableArticle(article),
+      );
+  } catch (error) {
+    console.warn(
+      '[articles] Supabase is unavailable:',
+      error instanceof Error ? error.message : 'unknown error',
+    );
+    return [];
+  }
+}
+
+/**
+ * Simpan artikel feed ke tabel `articles` secara permanen.
+ *
+ * `external_id` (hash URL) adalah kunci unik. Baris yang sudah ada tidak
+ * ditimpa (`ignoreDuplicates`), sehingga slug artikel terkunci setelah
+ * tersimpan. Konflik unik lain (mis. judul kembar) dilewati per baris tanpa
+ * menggagalkan artikel lain.
+ */
+const persistedFeedHashes = new Set<string>();
+
+export async function persistFeedArticles(articles: Article[]): Promise<void> {
+  if (!isSupabaseAdminConfigured() || articles.length === 0) return;
+
+  const rows: ReturnType<typeof toFeedRow>[] = [];
+  const batchHashes = new Set<string>();
+
+  for (const article of articles) {
+    if (!isRoutableArticle(article)) continue;
+    const hash = newsArticleHash(article.slug);
+    if (!hash || persistedFeedHashes.has(hash) || batchHashes.has(hash)) continue;
+    batchHashes.add(hash);
+    rows.push(toFeedRow(article, hash));
+  }
+
+  if (rows.length === 0) return;
+
+  const markPersisted = (row: { external_id: string }) =>
+    persistedFeedHashes.add(row.external_id);
+
+  try {
+    const supabase = createAdminClient();
+    const { error } = await supabase
+      .from('articles')
+      .upsert(rows, { onConflict: 'external_id', ignoreDuplicates: true });
+
+    if (!error) {
+      rows.forEach(markPersisted);
+      return;
+    }
+
+    if (error.code !== '23505') {
+      console.warn('[articles] gagal menyimpan artikel feed:', error.message);
+      return;
+    }
+
+    // Ada judul/slug kembar di batch: ulangi per baris agar sisanya tetap masuk.
+    for (const row of rows) {
+      const { error: rowError } = await supabase
+        .from('articles')
+        .upsert([row], { onConflict: 'external_id', ignoreDuplicates: true });
+
+      if (!rowError || rowError.code === '23505') {
+        // 23505 = sudah ada baris dengan slug/judul yang sama; jangan diulang.
+        markPersisted(row);
+      } else {
+        console.warn('[articles] gagal menyimpan artikel feed:', rowError.message);
+      }
+    }
+  } catch (error) {
+    console.warn(
+      '[articles] gagal menyimpan artikel feed:',
+      error instanceof Error ? error.message : 'unknown error',
+    );
+  }
+}
+
+/** Satu artikel tersimpan berdasarkan slug persis. */
+async function getStoredArticleBySlug(slug: string): Promise<Article | null> {
+  if (!isSupabaseAdminConfigured()) return null;
+
+  try {
+    const supabase = createAdminClient();
+    const { data, error } = await supabase
+      .from('articles')
+      .select(STORED_COLUMNS)
+      .eq('slug', slug)
+      .maybeSingle();
+
+    if (error) {
+      console.warn(`[article:${slug}] Supabase fetch failed:`, error.message);
+      return null;
+    }
+    if (!data) return null;
+
+    const row = data as unknown as StoredArticleRow;
+    const mapped = row.source === FEED_SOURCE ? mapFeedRow(row) : mapArticleRow(row);
+    return mapped && isRoutableArticle(mapped) ? mapped : null;
+  } catch (error) {
+    console.warn(
+      `[article:${slug}] Supabase is unavailable:`,
+      error instanceof Error ? error.message : 'unknown error',
+    );
+    return null;
+  }
+}
+
+/** Fallback bila slug artikel feed berubah: cari lewat hash di akhir slug. */
+async function getStoredArticleByHash(hash: string): Promise<Article | null> {
+  if (!isSupabaseAdminConfigured()) return null;
+
+  try {
+    const supabase = createAdminClient();
+    const { data, error } = await supabase
+      .from('articles')
+      .select(STORED_COLUMNS)
+      .eq('external_id', hash)
+      .limit(1);
+
+    if (error) {
+      console.warn(`[article:hash:${hash}] Supabase fetch failed:`, error.message);
+      return null;
+    }
+
+    let row = (data?.[0] as unknown as StoredArticleRow | undefined) ?? null;
+
+    if (!row) {
+      const bySuffix = await supabase
+        .from('articles')
+        .select(STORED_COLUMNS)
+        .like('slug', `%-${hash}`)
+        .order('created_at', { ascending: true })
+        .limit(1);
+      row = (bySuffix.data?.[0] as unknown as StoredArticleRow | undefined) ?? null;
+    }
+
+    if (!row) return null;
+    const mapped = row.source === FEED_SOURCE ? mapFeedRow(row) : mapArticleRow(row);
+    return mapped && isRoutableArticle(mapped) ? mapped : null;
+  } catch (error) {
+    console.warn(
+      `[article:hash:${hash}] Supabase is unavailable:`,
+      error instanceof Error ? error.message : 'unknown error',
+    );
+    return null;
+  }
+}
+
+/** Detail artikel menerjemahkan lebih banyak paragraf daripada kartu feed. */
+async function localizeDetail(article: Article, lang: string): Promise<Article> {
+  const [localized] = await localizeArticles(
+    [article],
+    lang,
+    DETAIL_TRANSLATED_BLOCKS,
+  );
+  return localized ?? article;
+}
+
+/** Identitas artikel: hash URL untuk artikel feed, slug untuk artikel redaksi. */
+function articleIdentity(article: Article): string {
+  const hash = newsArticleHash(article.slug);
+  return hash ? `hash:${hash}` : `slug:${article.slug}`;
+}
+
 function mergeArticles(primary: Article[], secondary: Article[]): Article[] {
-  const seen = new Set(primary.map((article) => article.slug));
+  const seen = new Set(primary.map(articleIdentity));
 
   return [
     ...primary,
-    ...secondary.filter((article) => !seen.has(article.slug)),
+    ...secondary.filter((article) => !seen.has(articleIdentity(article))),
   ];
 }
 
@@ -236,17 +570,18 @@ function sortByDate(articles: Article[]): Article[] {
 }
 
 /**
- * Beranda: tulisan redaksi didahulukan, sisanya berita GNews terbaru.
+ * Beranda: artikel tersimpan didahulukan, sisanya berita feed terbaru.
  * Artikel berisi utuh didahulukan agar hero & slider tidak diisi artikel
  * galeri foto/ringkasan pendek; tiga teratas ditandai featured.
  */
 export async function getHomepageArticles(lang = 'id'): Promise<Article[]> {
-  const [editorial, news] = await Promise.all([
-    getEditorialArticles(),
+  const [stored, news] = await Promise.all([
+    getStoredArticles(),
     getAllNewsArticles(lang).catch(() => []),
   ]);
+  await persistFeedArticles(news);
 
-  const merged = sortByDate(mergeArticles(editorial, news));
+  const merged = sortByDate(mergeArticles(stored, news));
   // Hanya artikel dengan isi nyata yang tampil; ringkasan pendek dibuang.
   const ranked = selectPublishableArticles(merged);
 
@@ -266,7 +601,7 @@ export async function getArticlesByCategory(
 ): Promise<Article[]> {
   // Berita satwa liar/kejadian alam yang direklasifikasi dari gaya-hidup
   // tetap perlu tampil di kategori tujuannya (hiburan).
-  const editorialPromise = getEditorialArticles(category);
+  const storedPromise = getStoredArticles(category);
   let news = await getCategoryFeed(category, lang);
   // Feed gaya-hidup kini bisa memuat artikel yang direklasifikasi ke hiburan;
   // halaman gaya-hidup hanya menampilkan artikel yang tetap gaya-hidup.
@@ -282,74 +617,58 @@ export async function getArticlesByCategory(
       ...extra.filter((article) => article.category === 'hiburan'),
     ];
   }
-  const editorial = await editorialPromise;
+  await persistFeedArticles(news);
+  const stored = await storedPromise;
 
   return localizeArticles(
-    selectPublishableArticles(sortByDate(mergeArticles(editorial, news))),
+    selectPublishableArticles(sortByDate(mergeArticles(stored, news))),
     lang,
   );
 }
 
 /** Seluruh artikel untuk halaman arsip & indeks pencarian. */
 export async function getAllArticles(lang = 'id'): Promise<Article[]> {
-  const [editorial, news] = await Promise.all([
-    getEditorialArticles(),
+  const [stored, news] = await Promise.all([
+    getStoredArticles(),
     getAllNewsArticles(lang).catch(() => []),
   ]);
+  await persistFeedArticles(news);
 
   return localizeArticles(
-    selectPublishableArticles(sortByDate(mergeArticles(editorial, news))),
+    selectPublishableArticles(sortByDate(mergeArticles(stored, news))),
     lang,
   );
 }
 
 /**
- * Detail artikel.
+ * Resolver tunggal halaman detail (dipakai juga metadata).
  *
- * Slug berakhiran hash GNews diambil dari pool feed yang sudah ter-cache;
- * slug lain dicari di Supabase lalu di pool berita yang sudah ter-cache.
+ * Urutan: baris tersimpan (redaksi + feed permanen) → fallback hash di akhir
+ * slug bila slug berubah → feed langsung yang lalu disimpan permanen.
  */
 export async function getArticleBySlug(
   slug: string,
   lang = 'id',
+  options: { enrich?: boolean } = {},
 ): Promise<Article | null> {
   if (!isValidArticleSlug(slug)) return null;
 
-  if (isNewsArticleSlug(slug)) {
-    const article = await getNewsArticleBySlug(slug, lang);
-    if (article) return article;
+  const stored = await getStoredArticleBySlug(slug);
+  if (stored) return localizeDetail(stored, lang);
+
+  const hash = newsArticleHash(slug);
+  if (hash) {
+    const byHash = await getStoredArticleByHash(hash);
+    if (byHash) return localizeDetail(byHash, lang);
   }
 
-  if (isSupabaseAdminConfigured()) {
-    try {
-      const supabase = createAdminClient();
-      const { data, error } = await supabase
-        .from('articles')
-        .select(ARTICLE_COLUMNS)
-        .eq('slug', slug)
-        .maybeSingle();
+  const live = await getNewsArticleBySlug(slug, lang, options).catch(
+    () => null,
+  );
+  if (!live) return null;
 
-      if (error) {
-        console.warn(`[article:${slug}] Supabase fetch failed:`, error.message);
-      } else if (data) {
-        const mapped = mapArticleRow(data as unknown as ArticleRow);
-        if (mapped && isRoutableArticle(mapped)) return mapped;
-      }
-    } catch (error) {
-      console.warn(
-        `[article:${slug}] Supabase is unavailable:`,
-        error instanceof Error ? error.message : 'unknown error',
-      );
-    }
-  }
-
-  const pool = await getAllNewsArticles(lang).catch(() => []);
-  const found = pool.find((article) => article.slug === slug) ?? null;
-
-  if (!found || found.slug !== slug || !isRoutableArticle(found)) return null;
-
-  const [localized] = await localizeArticles([found], lang);
-  return localized ?? found;
+  await persistFeedArticles([live]);
+  return live;
 }
 
 /** Berita terkait dari kategori yang sama, dilengkapi kategori lain. */
@@ -360,7 +679,7 @@ export async function getRelatedArticles(
 ): Promise<Article[]> {
   const [sameCategory, latest] = await Promise.all([
     getArticlesByCategory(article.category, lang),
-    getAllNewsArticles(lang).catch(() => []),
+    getAllArticles(lang).catch(() => []),
   ]);
 
   const related = sameCategory.filter((item) => item.slug !== article.slug);
@@ -430,7 +749,10 @@ export async function getPopularArticles(
       lang,
     );
 
-    return localized.slice(0, limit);
+    const popular = localized.slice(0, limit);
+    await persistFeedArticles(popular);
+
+    return popular;
   } catch (error) {
     console.warn(
       '[articles] getPopularArticles fallback:',
@@ -461,7 +783,7 @@ export async function getMegaMenuArticles(
 ): Promise<Record<string, MegaMenuArticle[]>> {
   const entries = await Promise.all(
     categories.map(async (category) => {
-      const editorialPromise = getEditorialArticles(category.slug);
+      const storedPromise = getStoredArticles(category.slug);
       let news = await getCategoryFeed(category.slug, lang);
       if (category.slug === 'gaya-hidup') {
         news = news.filter((article) => article.category === 'gaya-hidup');
@@ -475,8 +797,9 @@ export async function getMegaMenuArticles(
           ...extra.filter((article) => article.category === 'hiburan'),
         ];
       }
-      const editorial = await editorialPromise;
-      const merged = sortByDate(mergeArticles(editorial, news));
+      await persistFeedArticles(news);
+      const stored = await storedPromise;
+      const merged = sortByDate(mergeArticles(stored, news));
       const articles = await localizeArticles(
         merged.filter(isRoutableArticle),
         lang,

@@ -241,6 +241,12 @@ export function isNewsArticleSlug(slug: string): boolean {
   return EXTERNAL_SLUG_PATTERN.test(slug);
 }
 
+/** Hash 8 hex di akhir slug artikel feed, atau null bila tidak ada. */
+export function newsArticleHash(slug: string): string | null {
+  const match = EXTERNAL_SLUG_PATTERN.exec(slug);
+  return match ? match[1].toLowerCase() : null;
+}
+
 function apiKey(): string | null {
   const key = process.env.GNEWS_API_KEY?.trim();
   return key ? key : null;

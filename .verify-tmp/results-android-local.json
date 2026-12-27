@@ -1,0 +1,3069 @@
+{
+  "meta": {
+    "mode": "android",
+    "viewport": {
+      "name": "Android Pixel 7 (emulasi)",
+      "width": 412,
+      "height": 915,
+      "dpr": 2.625,
+      "touch": true
+    },
+    "base": "http://localhost:3000",
+    "startedAt": "2026-12-27T03:36:32.010Z",
+    "updatedAt": "2026-12-27T03:40:09.619Z",
+    "sourcePages": [
+      {
+        "path": "/",
+        "label": "Beranda"
+      },
+      {
+        "path": "/all-article",
+        "label": "Semua Artikel"
+      },
+      {
+        "path": "/arsip",
+        "label": "Arsip"
+      },
+      {
+        "path": "/nasional",
+        "label": "Nasional"
+      },
+      {
+        "path": "/internasional",
+        "label": "Internasional"
+      },
+      {
+        "path": "/ekonomi",
+        "label": "Ekonomi"
+      },
+      {
+        "path": "/olahraga",
+        "label": "Olahraga"
+      },
+      {
+        "path": "/teknologi",
+        "label": "Teknologi"
+      },
+      {
+        "path": "/hiburan",
+        "label": "Hiburan"
+      },
+      {
+        "path": "/hukum",
+        "label": "Hukum"
+      },
+      {
+        "path": "/gaya-hidup",
+        "label": "Gaya Hidup"
+      }
+    ],
+    "summary": {
+      "totalTested": 52,
+      "passed": 52,
+      "failed": 0,
+      "failed404": 0,
+      "failedOther": 0
+    },
+    "finishedAt": "2026-12-27T03:40:09.619Z",
+    "skippedHiddenDesktopOnly": [],
+    "allTestedHrefs": [
+      "/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+      "/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+      "/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+      "/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+      "/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+      "/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+      "/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+      "/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+      "/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+      "/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+      "/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+      "/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+      "/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+      "/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+      "/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+      "/artikel/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal-75892df3",
+      "/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+      "/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+      "/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+      "/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+      "/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+      "/artikel/angin-tumbangkan-dr-doom-di-bundaran-cito-begini-kondisinya-sekarang-3bf6add5",
+      "/artikel/netizen-ikut-bahagia-sambut-nita-violina-marwah-menikah-031063b1",
+      "/artikel/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay-930d887c",
+      "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+      "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d",
+      "/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68",
+      "/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+      "/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+      "/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+      "/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+      "/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+      "/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+      "/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+      "/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+      "/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+      "/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+      "/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+      "/artikel/pendukung-hizbullah-blokir-jalan-menuju-bandara-internasional-beirut-d86bda9b",
+      "/artikel/pria-di-jepang-dipenjara-18-bulan-gegara-bunuh-50-hamster-cda3fbcf",
+      "/artikel/natal-mencekam-di-gaza-bom-israel-hantam-permukiman-dekat-gereja-kelua-8b0de5c4",
+      "/artikel/sty-beber-penyebab-utama-persija-gagal-menang-lawan-pss-951d2659",
+      "/artikel/mengapa-indonesia-diseret-seret-dalam-manuver-turki-membuang-s-400-rus-e0845892",
+      "/artikel/top-3-sports-persija-imbang-man-city-petik-kemenangan-b625e077",
+      "/artikel/konsistensi-dukungan-ri-bagi-palestina-4f9e8fd2",
+      "/artikel/klasemen-liga-inggris-man-city-dan-brighton-tekan-arsenal-135c0abb",
+      "/artikel/setara-salmon-ikan-kembung-jadi-pilihan-yang-baik-buat-kesehatan-otak-3cc9fa01",
+      "/artikel/punya-pasangan-tak-jadi-jaminan-bahagia-ini-kata-studi-cc1833d9",
+      "/artikel/militansi-army-nganjuk-kerja-part-time-dari-smp-demi-nonton-bts-749cb8d6",
+      "/artikel/cerita-suami-antar-istri-ke-konser-bts-happy-wife-happy-life-9dc74706",
+      "/artikel/cara-mengenali-uang-palsu-dengan-metode-3d-yang-benar-71d0159b",
+      "/artikel/cara-perpanjang-paspor-online-ini-syarat-dan-biayanya-59daeec1"
+    ],
+    "failedUrls404": []
+  },
+  "pages": {
+    "/": {
+      "label": "Beranda",
+      "hrefs": [
+        "/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+        "/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+        "/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+        "/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+        "/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+        "/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+        "/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+        "/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+        "/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+        "/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+        "/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+        "/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+        "/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+        "/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+        "/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+        "/artikel/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal-75892df3",
+        "/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+        "/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+        "/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+        "/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+        "/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+        "/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+        "/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+        "/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+        "/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+        "/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+        "/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+        "/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+        "/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+        "/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+        "/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+        "/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+        "/artikel/angin-tumbangkan-dr-doom-di-bundaran-cito-begini-kondisinya-sekarang-3bf6add5",
+        "/artikel/netizen-ikut-bahagia-sambut-nita-violina-marwah-menikah-031063b1",
+        "/artikel/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay-930d887c",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ],
+      "visibleHrefs": [
+        "/artikel/angin-tumbangkan-dr-doom-di-bundaran-cito-begini-kondisinya-sekarang-3bf6add5",
+        "/artikel/netizen-ikut-bahagia-sambut-nita-violina-marwah-menikah-031063b1",
+        "/artikel/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay-930d887c",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ],
+      "hiddenDesktopOnly": [
+        "/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+        "/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+        "/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+        "/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+        "/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+        "/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+        "/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+        "/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+        "/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+        "/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+        "/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e"
+      ]
+    },
+    "/all-article": {
+      "label": "Semua Artikel",
+      "hrefs": [
+        "/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+        "/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+        "/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+        "/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+        "/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+        "/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+        "/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+        "/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+        "/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+        "/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+        "/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+        "/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+        "/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68",
+        "/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+        "/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+        "/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+        "/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+        "/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+        "/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+        "/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+        "/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+        "/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+        "/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+        "/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+        "/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+        "/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+        "/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+        "/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+        "/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+        "/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+        "/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+        "/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+        "/artikel/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal-75892df3",
+        "/artikel/pendukung-hizbullah-blokir-jalan-menuju-bandara-internasional-beirut-d86bda9b",
+        "/artikel/pria-di-jepang-dipenjara-18-bulan-gegara-bunuh-50-hamster-cda3fbcf",
+        "/artikel/netizen-ikut-bahagia-sambut-nita-violina-marwah-menikah-031063b1",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d",
+        "/artikel/natal-mencekam-di-gaza-bom-israel-hantam-permukiman-dekat-gereja-kelua-8b0de5c4",
+        "/artikel/sty-beber-penyebab-utama-persija-gagal-menang-lawan-pss-951d2659",
+        "/artikel/mengapa-indonesia-diseret-seret-dalam-manuver-turki-membuang-s-400-rus-e0845892",
+        "/artikel/top-3-sports-persija-imbang-man-city-petik-kemenangan-b625e077",
+        "/artikel/konsistensi-dukungan-ri-bagi-palestina-4f9e8fd2",
+        "/artikel/klasemen-liga-inggris-man-city-dan-brighton-tekan-arsenal-135c0abb",
+        "/artikel/setara-salmon-ikan-kembung-jadi-pilihan-yang-baik-buat-kesehatan-otak-3cc9fa01",
+        "/artikel/punya-pasangan-tak-jadi-jaminan-bahagia-ini-kata-studi-cc1833d9",
+        "/artikel/militansi-army-nganjuk-kerja-part-time-dari-smp-demi-nonton-bts-749cb8d6",
+        "/artikel/cerita-suami-antar-istri-ke-konser-bts-happy-wife-happy-life-9dc74706",
+        "/artikel/angin-tumbangkan-dr-doom-di-bundaran-cito-begini-kondisinya-sekarang-3bf6add5",
+        "/artikel/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay-930d887c",
+        "/artikel/cara-mengenali-uang-palsu-dengan-metode-3d-yang-benar-71d0159b",
+        "/artikel/cara-perpanjang-paspor-online-ini-syarat-dan-biayanya-59daeec1"
+      ],
+      "visibleHrefs": [
+        "/artikel/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal-75892df3",
+        "/artikel/pendukung-hizbullah-blokir-jalan-menuju-bandara-internasional-beirut-d86bda9b",
+        "/artikel/pria-di-jepang-dipenjara-18-bulan-gegara-bunuh-50-hamster-cda3fbcf",
+        "/artikel/netizen-ikut-bahagia-sambut-nita-violina-marwah-menikah-031063b1",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d",
+        "/artikel/natal-mencekam-di-gaza-bom-israel-hantam-permukiman-dekat-gereja-kelua-8b0de5c4",
+        "/artikel/sty-beber-penyebab-utama-persija-gagal-menang-lawan-pss-951d2659",
+        "/artikel/mengapa-indonesia-diseret-seret-dalam-manuver-turki-membuang-s-400-rus-e0845892",
+        "/artikel/top-3-sports-persija-imbang-man-city-petik-kemenangan-b625e077",
+        "/artikel/konsistensi-dukungan-ri-bagi-palestina-4f9e8fd2",
+        "/artikel/klasemen-liga-inggris-man-city-dan-brighton-tekan-arsenal-135c0abb",
+        "/artikel/setara-salmon-ikan-kembung-jadi-pilihan-yang-baik-buat-kesehatan-otak-3cc9fa01",
+        "/artikel/punya-pasangan-tak-jadi-jaminan-bahagia-ini-kata-studi-cc1833d9",
+        "/artikel/militansi-army-nganjuk-kerja-part-time-dari-smp-demi-nonton-bts-749cb8d6",
+        "/artikel/cerita-suami-antar-istri-ke-konser-bts-happy-wife-happy-life-9dc74706",
+        "/artikel/angin-tumbangkan-dr-doom-di-bundaran-cito-begini-kondisinya-sekarang-3bf6add5",
+        "/artikel/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay-930d887c",
+        "/artikel/cara-mengenali-uang-palsu-dengan-metode-3d-yang-benar-71d0159b",
+        "/artikel/cara-perpanjang-paspor-online-ini-syarat-dan-biayanya-59daeec1"
+      ]
+    },
+    "/arsip": {
+      "label": "Arsip",
+      "hrefs": [
+        "/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+        "/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+        "/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+        "/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+        "/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+        "/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+        "/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+        "/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+        "/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+        "/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+        "/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+        "/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+        "/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68",
+        "/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+        "/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+        "/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+        "/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+        "/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+        "/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+        "/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+        "/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+        "/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+        "/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+        "/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+        "/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+        "/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+        "/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+        "/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+        "/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+        "/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+        "/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+        "/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+        "/artikel/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal-75892df3",
+        "/artikel/pendukung-hizbullah-blokir-jalan-menuju-bandara-internasional-beirut-d86bda9b",
+        "/artikel/pria-di-jepang-dipenjara-18-bulan-gegara-bunuh-50-hamster-cda3fbcf",
+        "/artikel/netizen-ikut-bahagia-sambut-nita-violina-marwah-menikah-031063b1",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d",
+        "/artikel/natal-mencekam-di-gaza-bom-israel-hantam-permukiman-dekat-gereja-kelua-8b0de5c4",
+        "/artikel/sty-beber-penyebab-utama-persija-gagal-menang-lawan-pss-951d2659",
+        "/artikel/mengapa-indonesia-diseret-seret-dalam-manuver-turki-membuang-s-400-rus-e0845892",
+        "/artikel/top-3-sports-persija-imbang-man-city-petik-kemenangan-b625e077",
+        "/artikel/konsistensi-dukungan-ri-bagi-palestina-4f9e8fd2",
+        "/artikel/klasemen-liga-inggris-man-city-dan-brighton-tekan-arsenal-135c0abb",
+        "/artikel/setara-salmon-ikan-kembung-jadi-pilihan-yang-baik-buat-kesehatan-otak-3cc9fa01",
+        "/artikel/punya-pasangan-tak-jadi-jaminan-bahagia-ini-kata-studi-cc1833d9",
+        "/artikel/militansi-army-nganjuk-kerja-part-time-dari-smp-demi-nonton-bts-749cb8d6",
+        "/artikel/cerita-suami-antar-istri-ke-konser-bts-happy-wife-happy-life-9dc74706",
+        "/artikel/angin-tumbangkan-dr-doom-di-bundaran-cito-begini-kondisinya-sekarang-3bf6add5",
+        "/artikel/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay-930d887c",
+        "/artikel/cara-mengenali-uang-palsu-dengan-metode-3d-yang-benar-71d0159b",
+        "/artikel/cara-perpanjang-paspor-online-ini-syarat-dan-biayanya-59daeec1"
+      ],
+      "visibleHrefs": [
+        "/artikel/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal-75892df3",
+        "/artikel/pendukung-hizbullah-blokir-jalan-menuju-bandara-internasional-beirut-d86bda9b",
+        "/artikel/pria-di-jepang-dipenjara-18-bulan-gegara-bunuh-50-hamster-cda3fbcf",
+        "/artikel/netizen-ikut-bahagia-sambut-nita-violina-marwah-menikah-031063b1",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d",
+        "/artikel/natal-mencekam-di-gaza-bom-israel-hantam-permukiman-dekat-gereja-kelua-8b0de5c4",
+        "/artikel/sty-beber-penyebab-utama-persija-gagal-menang-lawan-pss-951d2659",
+        "/artikel/mengapa-indonesia-diseret-seret-dalam-manuver-turki-membuang-s-400-rus-e0845892",
+        "/artikel/top-3-sports-persija-imbang-man-city-petik-kemenangan-b625e077",
+        "/artikel/konsistensi-dukungan-ri-bagi-palestina-4f9e8fd2",
+        "/artikel/klasemen-liga-inggris-man-city-dan-brighton-tekan-arsenal-135c0abb",
+        "/artikel/setara-salmon-ikan-kembung-jadi-pilihan-yang-baik-buat-kesehatan-otak-3cc9fa01",
+        "/artikel/punya-pasangan-tak-jadi-jaminan-bahagia-ini-kata-studi-cc1833d9",
+        "/artikel/militansi-army-nganjuk-kerja-part-time-dari-smp-demi-nonton-bts-749cb8d6",
+        "/artikel/cerita-suami-antar-istri-ke-konser-bts-happy-wife-happy-life-9dc74706",
+        "/artikel/angin-tumbangkan-dr-doom-di-bundaran-cito-begini-kondisinya-sekarang-3bf6add5",
+        "/artikel/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay-930d887c",
+        "/artikel/cara-mengenali-uang-palsu-dengan-metode-3d-yang-benar-71d0159b",
+        "/artikel/cara-perpanjang-paspor-online-ini-syarat-dan-biayanya-59daeec1"
+      ]
+    },
+    "/nasional": {
+      "label": "Nasional",
+      "hrefs": [
+        "/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+        "/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+        "/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+        "/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+        "/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+        "/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+        "/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+        "/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+        "/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+        "/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+        "/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+        "/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+        "/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68",
+        "/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+        "/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+        "/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+        "/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+        "/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+        "/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+        "/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+        "/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+        "/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+        "/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+        "/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+        "/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+        "/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+        "/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+        "/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+        "/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+        "/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+        "/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+        "/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+        "/artikel/angin-tumbangkan-dr-doom-di-bundaran-cito-begini-kondisinya-sekarang-3bf6add5",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ],
+      "visibleHrefs": [
+        "/artikel/angin-tumbangkan-dr-doom-di-bundaran-cito-begini-kondisinya-sekarang-3bf6add5",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ]
+    },
+    "/internasional": {
+      "label": "Internasional",
+      "hrefs": [
+        "/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+        "/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+        "/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+        "/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+        "/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+        "/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+        "/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+        "/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+        "/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+        "/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+        "/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+        "/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+        "/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68",
+        "/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+        "/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+        "/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+        "/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+        "/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+        "/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+        "/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+        "/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+        "/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+        "/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+        "/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+        "/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+        "/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+        "/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+        "/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+        "/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+        "/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+        "/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+        "/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+        "/artikel/pendukung-hizbullah-blokir-jalan-menuju-bandara-internasional-beirut-d86bda9b",
+        "/artikel/pria-di-jepang-dipenjara-18-bulan-gegara-bunuh-50-hamster-cda3fbcf",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/natal-mencekam-di-gaza-bom-israel-hantam-permukiman-dekat-gereja-kelua-8b0de5c4",
+        "/artikel/mengapa-indonesia-diseret-seret-dalam-manuver-turki-membuang-s-400-rus-e0845892",
+        "/artikel/konsistensi-dukungan-ri-bagi-palestina-4f9e8fd2",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ],
+      "visibleHrefs": [
+        "/artikel/pendukung-hizbullah-blokir-jalan-menuju-bandara-internasional-beirut-d86bda9b",
+        "/artikel/pria-di-jepang-dipenjara-18-bulan-gegara-bunuh-50-hamster-cda3fbcf",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/natal-mencekam-di-gaza-bom-israel-hantam-permukiman-dekat-gereja-kelua-8b0de5c4",
+        "/artikel/mengapa-indonesia-diseret-seret-dalam-manuver-turki-membuang-s-400-rus-e0845892",
+        "/artikel/konsistensi-dukungan-ri-bagi-palestina-4f9e8fd2",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ]
+    },
+    "/ekonomi": {
+      "label": "Ekonomi",
+      "hrefs": [
+        "/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+        "/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+        "/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+        "/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+        "/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+        "/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+        "/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+        "/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+        "/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+        "/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+        "/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+        "/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+        "/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68",
+        "/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+        "/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+        "/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+        "/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+        "/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+        "/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+        "/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+        "/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+        "/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+        "/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+        "/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+        "/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+        "/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+        "/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+        "/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+        "/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+        "/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+        "/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+        "/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ],
+      "visibleHrefs": [
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ]
+    },
+    "/olahraga": {
+      "label": "Olahraga",
+      "hrefs": [
+        "/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+        "/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+        "/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+        "/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+        "/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+        "/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+        "/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+        "/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+        "/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+        "/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+        "/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+        "/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+        "/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68",
+        "/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+        "/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+        "/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+        "/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+        "/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+        "/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+        "/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+        "/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+        "/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+        "/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+        "/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+        "/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+        "/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+        "/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+        "/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+        "/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+        "/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+        "/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+        "/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+        "/artikel/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal-75892df3",
+        "/artikel/netizen-ikut-bahagia-sambut-nita-violina-marwah-menikah-031063b1",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d",
+        "/artikel/sty-beber-penyebab-utama-persija-gagal-menang-lawan-pss-951d2659",
+        "/artikel/top-3-sports-persija-imbang-man-city-petik-kemenangan-b625e077",
+        "/artikel/klasemen-liga-inggris-man-city-dan-brighton-tekan-arsenal-135c0abb",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e"
+      ],
+      "visibleHrefs": [
+        "/artikel/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal-75892df3",
+        "/artikel/netizen-ikut-bahagia-sambut-nita-violina-marwah-menikah-031063b1",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d",
+        "/artikel/sty-beber-penyebab-utama-persija-gagal-menang-lawan-pss-951d2659",
+        "/artikel/top-3-sports-persija-imbang-man-city-petik-kemenangan-b625e077",
+        "/artikel/klasemen-liga-inggris-man-city-dan-brighton-tekan-arsenal-135c0abb",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e"
+      ]
+    },
+    "/teknologi": {
+      "label": "Teknologi",
+      "hrefs": [
+        "/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+        "/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+        "/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+        "/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+        "/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+        "/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+        "/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+        "/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+        "/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+        "/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+        "/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+        "/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+        "/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68",
+        "/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+        "/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+        "/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+        "/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+        "/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+        "/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+        "/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+        "/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+        "/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+        "/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+        "/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+        "/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+        "/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+        "/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+        "/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+        "/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+        "/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+        "/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+        "/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+        "/artikel/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay-930d887c",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ],
+      "visibleHrefs": [
+        "/artikel/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay-930d887c",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ]
+    },
+    "/hiburan": {
+      "label": "Hiburan",
+      "hrefs": [
+        "/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+        "/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+        "/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+        "/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+        "/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+        "/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+        "/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+        "/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+        "/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+        "/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+        "/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+        "/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+        "/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68",
+        "/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+        "/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+        "/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+        "/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+        "/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+        "/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+        "/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+        "/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+        "/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+        "/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+        "/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+        "/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+        "/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+        "/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+        "/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+        "/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+        "/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+        "/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+        "/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+        "/artikel/militansi-army-nganjuk-kerja-part-time-dari-smp-demi-nonton-bts-749cb8d6",
+        "/artikel/cerita-suami-antar-istri-ke-konser-bts-happy-wife-happy-life-9dc74706",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ],
+      "visibleHrefs": [
+        "/artikel/militansi-army-nganjuk-kerja-part-time-dari-smp-demi-nonton-bts-749cb8d6",
+        "/artikel/cerita-suami-antar-istri-ke-konser-bts-happy-wife-happy-life-9dc74706",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ]
+    },
+    "/hukum": {
+      "label": "Hukum",
+      "hrefs": [
+        "/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+        "/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+        "/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+        "/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+        "/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+        "/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+        "/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+        "/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+        "/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+        "/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+        "/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+        "/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+        "/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68",
+        "/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+        "/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+        "/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+        "/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+        "/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+        "/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+        "/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+        "/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+        "/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+        "/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+        "/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+        "/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+        "/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+        "/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+        "/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+        "/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+        "/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+        "/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+        "/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+        "/artikel/cara-mengenali-uang-palsu-dengan-metode-3d-yang-benar-71d0159b",
+        "/artikel/cara-perpanjang-paspor-online-ini-syarat-dan-biayanya-59daeec1",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ],
+      "visibleHrefs": [
+        "/artikel/cara-mengenali-uang-palsu-dengan-metode-3d-yang-benar-71d0159b",
+        "/artikel/cara-perpanjang-paspor-online-ini-syarat-dan-biayanya-59daeec1",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ]
+    },
+    "/gaya-hidup": {
+      "label": "Gaya Hidup",
+      "hrefs": [
+        "/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+        "/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+        "/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+        "/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+        "/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+        "/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+        "/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+        "/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+        "/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+        "/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+        "/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+        "/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+        "/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68",
+        "/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+        "/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+        "/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+        "/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+        "/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+        "/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+        "/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+        "/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+        "/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+        "/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+        "/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+        "/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+        "/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+        "/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+        "/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+        "/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+        "/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+        "/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+        "/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+        "/artikel/setara-salmon-ikan-kembung-jadi-pilihan-yang-baik-buat-kesehatan-otak-3cc9fa01",
+        "/artikel/punya-pasangan-tak-jadi-jaminan-bahagia-ini-kata-studi-cc1833d9",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ],
+      "visibleHrefs": [
+        "/artikel/setara-salmon-ikan-kembung-jadi-pilihan-yang-baik-buat-kesehatan-otak-3cc9fa01",
+        "/artikel/punya-pasangan-tak-jadi-jaminan-bahagia-ini-kata-studi-cc1833d9",
+        "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+        "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d"
+      ]
+    }
+  },
+  "results": [
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+      "fullUrl": "http://localhost:3000/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+      "linkTitle": "Turis WNI Ambil iPhone di Toilet Bandara Changi, Berujung 5 Hari Bui",
+      "testedAt": "2026-12-27T03:36:48.081Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 3,
+      "clickTotalMs": 1335,
+      "pageUrl": "http://localhost:3000/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3",
+      "pageTitle": "Turis WNI Ambil iPhone di Toilet Bandara Changi, Berujung 5 Hari Bui | KABARLOKA",
+      "pageH1": "Turis WNI Ambil iPhone di Toilet Bandara Changi, Berujung 5 Hari Bui",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 2018,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/turis-wni-ambil-iphone-di-toilet-bandara-changi-berujung-5-hari-bui-0cd0c0c3?_rsc=m5EVYf79GeXAiu6W"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 6437
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+      "fullUrl": "http://localhost:3000/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+      "linkTitle": "Demak Trending: Tragis Bocah Kembar Tewas Diserbu Tawon",
+      "testedAt": "2026-12-27T03:36:52.723Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 247,
+      "pageUrl": "http://localhost:3000/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d",
+      "pageTitle": "Demak Trending: Tragis Bocah Kembar Tewas Diserbu Tawon | KABARLOKA",
+      "pageH1": "Demak Trending: Tragis Bocah Kembar Tewas Diserbu Tawon",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 4058,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/demak-trending-tragis-bocah-kembar-tewas-diserbu-tawon-616bac5d?_rsc=Sbh54YXTqXxK3CtB"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3631
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+      "fullUrl": "http://localhost:3000/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+      "linkTitle": "153 Pilot dan Pramugari di Soetta Dites Urine, 5 Orang Positif Narkoba",
+      "testedAt": "2026-12-27T03:36:56.425Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 283,
+      "pageUrl": "http://localhost:3000/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c",
+      "pageTitle": "153 Pilot dan Pramugari di Soetta Dites Urine, 5 Orang Positif Narkoba | KABARLOKA",
+      "pageH1": "153 Pilot dan Pramugari di Soetta Dites Urine, 5 Orang Positif Narkoba",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 4426,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba-2432570c?_rsc=0TvIj15A9XWn7XBH"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3564
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+      "fullUrl": "http://localhost:3000/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+      "linkTitle": "JakLingko Ungkap Risiko Lupa Tap Out di Sistem Tarif Integrasi",
+      "testedAt": "2026-12-27T03:36:59.530Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 237,
+      "pageUrl": "http://localhost:3000/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173",
+      "pageTitle": "JakLingko Ungkap Risiko Lupa Tap Out di Sistem Tarif Integrasi | KABARLOKA",
+      "pageH1": "JakLingko Ungkap Risiko Lupa Tap Out di Sistem Tarif Integrasi",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3239,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/jaklingko-ungkap-risiko-lupa-tap-out-di-sistem-tarif-integrasi-e4574173?_rsc=QKNmffW92Quvr_71"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3198
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+      "fullUrl": "http://localhost:3000/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+      "linkTitle": "Polandia aktifkan sistem pertahanan udara, tutup Bandara Rzeszow",
+      "testedAt": "2026-12-27T03:37:02.741Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 251,
+      "pageUrl": "http://localhost:3000/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060",
+      "pageTitle": "Polandia aktifkan sistem pertahanan udara, tutup Bandara Rzeszow | KABARLOKA",
+      "pageH1": "Polandia aktifkan sistem pertahanan udara, tutup Bandara Rzeszow",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3024,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/polandia-aktifkan-sistem-pertahanan-udara-tutup-bandara-rzeszow-a8c8f060?_rsc=tvzqDvwbtc5D7BQ6"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3106
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+      "fullUrl": "http://localhost:3000/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+      "linkTitle": "Eks Letkol AS Sebut NATO Sedang Berlari Menuju Perang Melawan Rusia, Bisa Pecah sebelum 2030",
+      "testedAt": "2026-12-27T03:37:05.773Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 246,
+      "pageUrl": "http://localhost:3000/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798",
+      "pageTitle": "Eks Letkol AS Sebut NATO Sedang Berlari Menuju Perang Melawan Rusia, Bisa Pecah sebelum 2030 | KABARLOKA",
+      "pageH1": "Eks Letkol AS Sebut NATO Sedang Berlari Menuju Perang Melawan Rusia, Bisa Pecah sebelum 2030",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3336,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/eks-letkol-as-sebut-nato-sedang-berlari-menuju-perang-melawan-rusia-bi-47df4798?_rsc=qSwnZ4XVqs1gbifg"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3115
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+      "fullUrl": "http://localhost:3000/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+      "linkTitle": "Bidik Kuba, AS Kerahkan 22 Pesawat Militer dalam Sehari",
+      "testedAt": "2026-12-27T03:37:08.841Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 242,
+      "pageUrl": "http://localhost:3000/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84",
+      "pageTitle": "Bidik Kuba, AS Kerahkan 22 Pesawat Militer dalam Sehari | KABARLOKA",
+      "pageH1": "Bidik Kuba, AS Kerahkan 22 Pesawat Militer dalam Sehari",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 2036,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/bidik-kuba-as-kerahkan-22-pesawat-militer-dalam-sehari-3aee7e84?_rsc=XVVkfnibAzWxa4Ms"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3175
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+      "fullUrl": "http://localhost:3000/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+      "linkTitle": "Drone diduga milik Rusia langgar wilayah udara dan jatuh di Polandia",
+      "testedAt": "2026-12-27T03:37:12.148Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 289,
+      "pageUrl": "http://localhost:3000/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599",
+      "pageTitle": "Drone diduga milik Rusia langgar wilayah udara dan jatuh di Polandia | KABARLOKA",
+      "pageH1": "Drone diduga milik Rusia langgar wilayah udara dan jatuh di Polandia",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 2200,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/drone-diduga-milik-rusia-langgar-wilayah-udara-dan-jatuh-di-polandia-8b57e599?_rsc=AOMLTFX_TeCtGXLK"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3147
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+      "fullUrl": "http://localhost:3000/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+      "linkTitle": "Usai Ajukan Bangkrut, Badai PHK Hantam Perusahaan Motor Listrik Ini",
+      "testedAt": "2026-12-27T03:37:15.209Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 222,
+      "pageUrl": "http://localhost:3000/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca",
+      "pageTitle": "Usai Ajukan Bangkrut, Badai PHK Hantam Perusahaan Motor Listrik Ini | KABARLOKA",
+      "pageH1": "Usai Ajukan Bangkrut, Badai PHK Hantam Perusahaan Motor Listrik Ini",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 5074,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini-ad03fdca?_rsc=54_7P-PKb0seMq6O"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3082
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+      "fullUrl": "http://localhost:3000/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+      "linkTitle": "Bikin Melongo! Gaji Karyawan Nvidia Tembus Rp 1 Miliar Sebulan",
+      "testedAt": "2026-12-27T03:37:18.343Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 238,
+      "pageUrl": "http://localhost:3000/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044",
+      "pageTitle": "Bikin Melongo! Gaji Karyawan Nvidia Tembus Rp 1 Miliar Sebulan | KABARLOKA",
+      "pageH1": "Bikin Melongo! Gaji Karyawan Nvidia Tembus Rp 1 Miliar Sebulan",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 2049,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/bikin-melongo-gaji-karyawan-nvidia-tembus-rp-1-miliar-sebulan-dee4c044?_rsc=9h6UAf2VNQWNnuj-"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3150
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+      "fullUrl": "http://localhost:3000/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+      "linkTitle": "61 Penumpang Gugat Korean Air, Masing-masing Dapat Rp 2,7 Juta",
+      "testedAt": "2026-12-27T03:37:21.445Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 235,
+      "pageUrl": "http://localhost:3000/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb",
+      "pageTitle": "61 Penumpang Gugat Korean Air, Masing-masing Dapat Rp 2,7 Juta | KABARLOKA",
+      "pageH1": "61 Penumpang Gugat Korean Air, Masing-masing Dapat Rp 2,7 Juta",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3577,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/61-penumpang-gugat-korean-air-masing-masing-dapat-rp-27-juta-2d1c2bcb?_rsc=9mAeZslcVGZ2f0Xv"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3178
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+      "fullUrl": "http://localhost:3000/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+      "linkTitle": "Suzuki Fronx Terbaru Kepergok Dites Lagi, Kini Wujudnya Lebih Jelas",
+      "testedAt": "2026-12-27T03:37:24.606Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 256,
+      "pageUrl": "http://localhost:3000/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856",
+      "pageTitle": "Suzuki Fronx Terbaru Kepergok Dites Lagi, Kini Wujudnya Lebih Jelas | KABARLOKA",
+      "pageH1": "Suzuki Fronx Terbaru Kepergok Dites Lagi, Kini Wujudnya Lebih Jelas",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 4150,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/suzuki-fronx-terbaru-kepergok-dites-lagi-kini-wujudnya-lebih-jelas-31198856?_rsc=peRfkBVH3sqwkoEq"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3049
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+      "fullUrl": "http://localhost:3000/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+      "linkTitle": "7 Debutan Timnas Indonesia di 2026",
+      "testedAt": "2026-12-27T03:37:27.707Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 241,
+      "pageUrl": "http://localhost:3000/artikel/7-debutan-timnas-indonesia-di-2026-55880096",
+      "pageTitle": "7 Debutan Timnas Indonesia di 2026 | KABARLOKA",
+      "pageH1": "7 Debutan Timnas Indonesia di 2026",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3804,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/7-debutan-timnas-indonesia-di-2026-55880096?_rsc=Ic114Q3CUcGcX6bF"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3145
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+      "fullUrl": "http://localhost:3000/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+      "linkTitle": "Amri/Nita, Pebulutangkis Indonesia Paling Mengejutkan di 2026",
+      "testedAt": "2026-12-27T03:37:30.809Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 226,
+      "pageUrl": "http://localhost:3000/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e",
+      "pageTitle": "Amri/Nita, Pebulutangkis Indonesia Paling Mengejutkan di 2026 | KABARLOKA",
+      "pageH1": "Amri/Nita, Pebulutangkis Indonesia Paling Mengejutkan di 2026",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 4256,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/amrinita-pebulutangkis-indonesia-paling-mengejutkan-di-2026-8562ad0e?_rsc=sVU8kVKTVrql95fe"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 2949
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+      "fullUrl": "http://localhost:3000/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+      "linkTitle": "Melempem di MU, Rashford Tetap Diminati Bayern Munchen",
+      "testedAt": "2026-12-27T03:37:33.736Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 239,
+      "pageUrl": "http://localhost:3000/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac",
+      "pageTitle": "Melempem di MU, Rashford Tetap Diminati Bayern Munchen | KABARLOKA",
+      "pageH1": "Melempem di MU, Rashford Tetap Diminati Bayern Munchen",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3207,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/melempem-di-mu-rashford-tetap-diminati-bayern-munchen-4598b6ac?_rsc=4MTzkgkwKyA8LMfh"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3029
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal-75892df3",
+      "fullUrl": "http://localhost:3000/artikel/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal-75892df3",
+      "linkTitle": "Pancing Kekuatan Terbaik MU, Pochettino Beri Libur Natal",
+      "testedAt": "2026-12-27T03:37:38.038Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 234,
+      "pageUrl": "http://localhost:3000/artikel/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal-75892df3",
+      "pageTitle": "Pancing Kekuatan Terbaik MU, Pochettino Beri Libur Natal | KABARLOKA",
+      "pageH1": "Pancing Kekuatan Terbaik MU, Pochettino Beri Libur Natal",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 1571,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal-75892df3?_rsc=UvN0bZM0d68DS2A4"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 4316
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+      "fullUrl": "http://localhost:3000/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+      "linkTitle": "Daftar 17 Wilayah Indonesia Berpotensi Hujan Lebat Hari Ini",
+      "testedAt": "2026-12-27T03:37:41.240Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 239,
+      "pageUrl": "http://localhost:3000/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83",
+      "pageTitle": "Daftar 17 Wilayah Indonesia Berpotensi Hujan Lebat Hari Ini | KABARLOKA",
+      "pageH1": "Daftar 17 Wilayah Indonesia Berpotensi Hujan Lebat Hari Ini",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3519,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/daftar-17-wilayah-indonesia-berpotensi-hujan-lebat-hari-ini-610a3f83?_rsc=-U4rE3b_iJlSnpel"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3217
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+      "fullUrl": "http://localhost:3000/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+      "linkTitle": "AI Dinilai Lampaui Manusia, Bos OpenAI Minta Badan Pengawas Pemerintah",
+      "testedAt": "2026-12-27T03:37:44.307Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 244,
+      "pageUrl": "http://localhost:3000/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50",
+      "pageTitle": "AI Dinilai Lampaui Manusia, Bos OpenAI Minta Badan Pengawas Pemerintah | KABARLOKA",
+      "pageH1": "AI Dinilai Lampaui Manusia, Bos OpenAI Minta Badan Pengawas Pemerintah",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3345,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah-1d263a50?_rsc=AfvHBn0fD5-p05Mh"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3012
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+      "fullUrl": "http://localhost:3000/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+      "linkTitle": "Huawei Watch D3 sudah hadir di Indonesia, ini spesifikasi dan fiturnya",
+      "testedAt": "2026-12-27T03:37:47.357Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 246,
+      "pageUrl": "http://localhost:3000/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8",
+      "pageTitle": "Huawei Watch D3 sudah hadir di Indonesia, ini spesifikasi dan fiturnya | KABARLOKA",
+      "pageH1": "Huawei Watch D3 sudah hadir di Indonesia, ini spesifikasi dan fiturnya",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 5185,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya-3a1612d8?_rsc=1JAvE3JauVJvT6d2"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3069
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+      "fullUrl": "http://localhost:3000/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+      "linkTitle": "Huawei Watch D3 punya 7 fitur unggulan, bisa pantau tensi 24 Jam",
+      "testedAt": "2026-12-27T03:37:50.439Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 233,
+      "pageUrl": "http://localhost:3000/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb",
+      "pageTitle": "Huawei Watch D3 punya 7 fitur unggulan, bisa pantau tensi 24 Jam | KABARLOKA",
+      "pageH1": "Huawei Watch D3 punya 7 fitur unggulan, bisa pantau tensi 24 Jam",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 5473,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam-a03216fb?_rsc=CttrKdavg_toZk9J"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 2987
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+      "fullUrl": "http://localhost:3000/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+      "linkTitle": "ARMY Lampung Tertahan di KMP Tribuana 1 Kandas Saat Menuju Konser BTS",
+      "testedAt": "2026-12-27T03:37:53.446Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 272,
+      "pageUrl": "http://localhost:3000/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28",
+      "pageTitle": "ARMY Lampung Tertahan di KMP Tribuana 1 Kandas Saat Menuju Konser BTS | KABARLOKA",
+      "pageH1": "ARMY Lampung Tertahan di KMP Tribuana 1 Kandas Saat Menuju Konser BTS",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3139,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts-d2e77e28?_rsc=ytTILrIomsE5YSL2"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3154
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/angin-tumbangkan-dr-doom-di-bundaran-cito-begini-kondisinya-sekarang-3bf6add5",
+      "fullUrl": "http://localhost:3000/artikel/angin-tumbangkan-dr-doom-di-bundaran-cito-begini-kondisinya-sekarang-3bf6add5",
+      "linkTitle": "Angin Tumbangkan Dr Doom di Bundaran Cito, Begini Kondisinya Sekarang",
+      "testedAt": "2026-12-27T03:37:56.710Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 242,
+      "pageUrl": "http://localhost:3000/artikel/angin-tumbangkan-dr-doom-di-bundaran-cito-begini-kondisinya-sekarang-3bf6add5",
+      "pageTitle": "Angin Tumbangkan Dr Doom di Bundaran Cito, Begini Kondisinya Sekarang | KABARLOKA",
+      "pageH1": "Angin Tumbangkan Dr Doom di Bundaran Cito, Begini Kondisinya Sekarang",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 4233,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/angin-tumbangkan-dr-doom-di-bundaran-cito-begini-kondisinya-sekarang-3bf6add5?_rsc=mncQfAKjZ_O22k3g"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3050
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/netizen-ikut-bahagia-sambut-nita-violina-marwah-menikah-031063b1",
+      "fullUrl": "http://localhost:3000/artikel/netizen-ikut-bahagia-sambut-nita-violina-marwah-menikah-031063b1",
+      "linkTitle": "Netizen Ikut Bahagia Sambut Nita Violina Marwah Menikah",
+      "testedAt": "2026-12-27T03:37:59.795Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 264,
+      "pageUrl": "http://localhost:3000/artikel/netizen-ikut-bahagia-sambut-nita-violina-marwah-menikah-031063b1",
+      "pageTitle": "Netizen Ikut Bahagia Sambut Nita Violina Marwah Menikah | KABARLOKA",
+      "pageH1": "Netizen Ikut Bahagia Sambut Nita Violina Marwah Menikah",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3609,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/netizen-ikut-bahagia-sambut-nita-violina-marwah-menikah-031063b1?_rsc=FetYPXwyIct03jfn"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3080
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay-930d887c",
+      "fullUrl": "http://localhost:3000/artikel/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay-930d887c",
+      "linkTitle": "10 perbedaan GTA VI dan GTA V, dari grafis hingga gameplay",
+      "testedAt": "2026-12-27T03:38:02.861Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 260,
+      "pageUrl": "http://localhost:3000/artikel/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay-930d887c",
+      "pageTitle": "10 perbedaan GTA VI dan GTA V, dari grafis hingga gameplay | KABARLOKA",
+      "pageH1": "10 perbedaan GTA VI dan GTA V, dari grafis hingga gameplay",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 6943,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay-930d887c?_rsc=snRvNO_EIpdFFVMN"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3003
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+      "fullUrl": "http://localhost:3000/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+      "linkTitle": "Rudal Houthi Serang Ibu Kota Arab Saudi, Puing-puingnya Tewaskan 2 Perempuan",
+      "testedAt": "2026-12-27T03:38:05.841Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 239,
+      "pageUrl": "http://localhost:3000/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e",
+      "pageTitle": "Rudal Houthi Serang Ibu Kota Arab Saudi, Puing-puingnya Tewaskan 2 Perempuan | KABARLOKA",
+      "pageH1": "Rudal Houthi Serang Ibu Kota Arab Saudi, Puing-puingnya Tewaskan 2 Perempuan",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 2647,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/rudal-houthi-serang-ibu-kota-arab-saudi-puing-puingnya-tewaskan-2-pere-68435c6e?_rsc=H_0NXzyORebPtmBK"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3076
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/",
+      "sourceLabel": "Beranda",
+      "href": "/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d",
+      "fullUrl": "http://localhost:3000/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d",
+      "linkTitle": "Kronologi Blunder Fatal Nadeo di PSS vs Persija",
+      "testedAt": "2026-12-27T03:38:08.931Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 238,
+      "pageUrl": "http://localhost:3000/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d",
+      "pageTitle": "Kronologi Blunder Fatal Nadeo di PSS vs Persija | KABARLOKA",
+      "pageH1": "Kronologi Blunder Fatal Nadeo di PSS vs Persija",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3118,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/kronologi-blunder-fatal-nadeo-di-pss-vs-persija-d26c067d?_rsc=6yJvQ_JafiYH5Y0s"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3063
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68",
+      "fullUrl": "http://localhost:3000/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68",
+      "linkTitle": "Persija Tertahan, Persib Punya Peluang Pepet Macan Kemayoran",
+      "testedAt": "2026-12-27T03:38:16.207Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 338,
+      "pageUrl": "http://localhost:3000/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68",
+      "pageTitle": "Persija Tertahan, Persib Punya Peluang Pepet Macan Kemayoran | KABARLOKA",
+      "pageH1": "Persija Tertahan, Persib Punya Peluang Pepet Macan Kemayoran",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 2549,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/persija-tertahan-persib-punya-peluang-pepet-macan-kemayoran-eea4ac68?_rsc=gNwvONqf7wUAzcjw"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3142
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+      "fullUrl": "http://localhost:3000/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+      "linkTitle": "Nilai Awal Kritikus Serial Harry Potter Ungguli Skor Film Pertama",
+      "testedAt": "2026-12-27T03:38:19.457Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 239,
+      "pageUrl": "http://localhost:3000/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b",
+      "pageTitle": "Nilai Awal Kritikus Serial Harry Potter Ungguli Skor Film Pertama | KABARLOKA",
+      "pageH1": "Nilai Awal Kritikus Serial Harry Potter Ungguli Skor Film Pertama",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 5206,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/nilai-awal-kritikus-serial-harry-potter-ungguli-skor-film-pertama-7cf4348b?_rsc=mgdUItfEL-pOmoyj"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 4717
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+      "fullUrl": "http://localhost:3000/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+      "linkTitle": "Avengers: Doomsday Kuasai Bioskop Amerika di Malam Natal",
+      "testedAt": "2026-12-27T03:38:24.129Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 271,
+      "pageUrl": "http://localhost:3000/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3",
+      "pageTitle": "Avengers: Doomsday Kuasai Bioskop Amerika di Malam Natal | KABARLOKA",
+      "pageH1": "Avengers: Doomsday Kuasai Bioskop Amerika di Malam Natal",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3390,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/avengers-doomsday-kuasai-bioskop-amerika-di-malam-natal-74ab81a3?_rsc=C_7dAFEdeY7bWHvO"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 4512
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+      "fullUrl": "http://localhost:3000/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+      "linkTitle": "JK Rowling Puji Serial Harry Potter dan Pasang Badan untuk Snape Baru",
+      "testedAt": "2026-12-27T03:38:28.592Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 296,
+      "pageUrl": "http://localhost:3000/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd",
+      "pageTitle": "JK Rowling Puji Serial Harry Potter dan Pasang Badan untuk Snape Baru | KABARLOKA",
+      "pageH1": "JK Rowling Puji Serial Harry Potter dan Pasang Badan untuk Snape Baru",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 5333,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/jk-rowling-puji-serial-harry-potter-dan-pasang-badan-untuk-snape-baru-f92eb8fd?_rsc=b0ykjCXGG8M8Hlqd"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3181
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+      "fullUrl": "http://localhost:3000/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+      "linkTitle": "Apa arti kain putih yang diikat di mobil? Ini makna dan fungsinya",
+      "testedAt": "2026-12-27T03:38:32.039Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 253,
+      "pageUrl": "http://localhost:3000/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765",
+      "pageTitle": "Apa arti kain putih yang diikat di mobil? Ini makna dan fungsinya | KABARLOKA",
+      "pageH1": "Apa arti kain putih yang diikat di mobil? Ini makna dan fungsinya",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 6589,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/apa-arti-kain-putih-yang-diikat-di-mobil-ini-makna-dan-fungsinya-9a98e765?_rsc=SjYSfc4S0iFrGwd1"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 4862
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+      "fullUrl": "http://localhost:3000/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+      "linkTitle": "6 risiko membeli rumah yang hanya memiliki AJB, wajib tahu!",
+      "testedAt": "2026-12-27T03:38:36.643Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 237,
+      "pageUrl": "http://localhost:3000/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7",
+      "pageTitle": "6 risiko membeli rumah yang hanya memiliki AJB, wajib tahu! | KABARLOKA",
+      "pageH1": "6 risiko membeli rumah yang hanya memiliki AJB, wajib tahu!",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 6216,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/6-risiko-membeli-rumah-yang-hanya-memiliki-ajb-wajib-tahu-716c64c7?_rsc=QjA9Ul6apEta9TH2"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3185
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+      "fullUrl": "http://localhost:3000/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+      "linkTitle": "7 cara mengecek sertifikat rumah asli atau palsu sebelum membeli",
+      "testedAt": "2026-12-27T03:38:40.659Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 254,
+      "pageUrl": "http://localhost:3000/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328",
+      "pageTitle": "7 cara mengecek sertifikat rumah asli atau palsu sebelum membeli | KABARLOKA",
+      "pageH1": "7 cara mengecek sertifikat rumah asli atau palsu sebelum membeli",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 6593,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/7-cara-mengecek-sertifikat-rumah-asli-atau-palsu-sebelum-membeli-00646328?_rsc=Q_L12fAQgife-uiX"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 4048
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+      "fullUrl": "http://localhost:3000/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+      "linkTitle": "Beli rumah? Kenali perbedaan AJB, SHGB, dan SHM",
+      "testedAt": "2026-12-27T03:38:43.840Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 252,
+      "pageUrl": "http://localhost:3000/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93",
+      "pageTitle": "Beli rumah? Kenali perbedaan AJB, SHGB, dan SHM | KABARLOKA",
+      "pageH1": "Beli rumah? Kenali perbedaan AJB, SHGB, dan SHM",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 7089,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/beli-rumah-kenali-perbedaan-ajb-shgb-dan-shm-a2c4eb93?_rsc=Uo1W18xkcOopNdIH"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3127
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+      "fullUrl": "http://localhost:3000/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+      "linkTitle": "4 Zodiak Paling Beruntung di 2027, Pintu Rezeki Terbuka",
+      "testedAt": "2026-12-27T03:38:46.939Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 256,
+      "pageUrl": "http://localhost:3000/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236",
+      "pageTitle": "4 Zodiak Paling Beruntung di 2027, Pintu Rezeki Terbuka | KABARLOKA",
+      "pageH1": "4 Zodiak Paling Beruntung di 2027, Pintu Rezeki Terbuka",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 4864,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/4-zodiak-paling-beruntung-di-2027-pintu-rezeki-terbuka-d91c3236?_rsc=x8oM7uI1coWXo2GG"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3077
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+      "fullUrl": "http://localhost:3000/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+      "linkTitle": "Kena Flush di Toilet Pesawat, Cincin Kawin Penumpang Tak Bisa Kembali",
+      "testedAt": "2026-12-27T03:38:50.121Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 329,
+      "pageUrl": "http://localhost:3000/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f",
+      "pageTitle": "Kena Flush di Toilet Pesawat, Cincin Kawin Penumpang Tak Bisa Kembali | KABARLOKA",
+      "pageH1": "Kena Flush di Toilet Pesawat, Cincin Kawin Penumpang Tak Bisa Kembali",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3998,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/kena-flush-di-toilet-pesawat-cincin-kawin-penumpang-tak-bisa-kembali-83e2582f?_rsc=i5pv8upz16rdD7_f"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3179
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+      "fullUrl": "http://localhost:3000/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+      "linkTitle": "Studi Ungkap Hotel yang Justru Ramai di Hari Kerja, Apa Penyebabnya?",
+      "testedAt": "2026-12-27T03:38:53.185Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 251,
+      "pageUrl": "http://localhost:3000/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3",
+      "pageTitle": "Studi Ungkap Hotel yang Justru Ramai di Hari Kerja, Apa Penyebabnya? | KABARLOKA",
+      "pageH1": "Studi Ungkap Hotel yang Justru Ramai di Hari Kerja, Apa Penyebabnya?",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 4145,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/studi-ungkap-hotel-yang-justru-ramai-di-hari-kerja-apa-penyebabnya-8d623ea3?_rsc=5HWJvmdNcXwKD5J-"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3048
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+      "fullUrl": "http://localhost:3000/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+      "linkTitle": "Daftar Event Awal Tahun 2027 di Bandung, Ada Konser hingga Festival",
+      "testedAt": "2026-12-27T03:38:56.234Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 239,
+      "pageUrl": "http://localhost:3000/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e",
+      "pageTitle": "Daftar Event Awal Tahun 2027 di Bandung, Ada Konser hingga Festival | KABARLOKA",
+      "pageH1": "Daftar Event Awal Tahun 2027 di Bandung, Ada Konser hingga Festival",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3418,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/daftar-event-awal-tahun-2027-di-bandung-ada-konser-hingga-festival-8e0cec0e?_rsc=bgBLHihQK-KUmSnk"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3104
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/pendukung-hizbullah-blokir-jalan-menuju-bandara-internasional-beirut-d86bda9b",
+      "fullUrl": "http://localhost:3000/artikel/pendukung-hizbullah-blokir-jalan-menuju-bandara-internasional-beirut-d86bda9b",
+      "linkTitle": "BREAKING INTERNASIONAL Pendukung Hizbullah blokir jalan menuju bandara internasional Beirut Para pengunjuk rasa sekaligus pendukung kelompok Hizbullah memblokir jalan menuju Bandar",
+      "testedAt": "2026-12-27T03:38:59.430Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 261,
+      "pageUrl": "http://localhost:3000/artikel/pendukung-hizbullah-blokir-jalan-menuju-bandara-internasional-beirut-d86bda9b",
+      "pageTitle": "Pendukung Hizbullah blokir jalan menuju bandara internasional Beirut | KABARLOKA",
+      "pageH1": "Pendukung Hizbullah blokir jalan menuju bandara internasional Beirut",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 2794,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/pendukung-hizbullah-blokir-jalan-menuju-bandara-internasional-beirut-d86bda9b?_rsc=d6pxLSok4R3t8WJI"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3138
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/pria-di-jepang-dipenjara-18-bulan-gegara-bunuh-50-hamster-cda3fbcf",
+      "fullUrl": "http://localhost:3000/artikel/pria-di-jepang-dipenjara-18-bulan-gegara-bunuh-50-hamster-cda3fbcf",
+      "linkTitle": "BREAKING INTERNASIONAL Pria di Jepang Dipenjara 18 Bulan Gegara Bunuh 50 Hamster Seorang pria di Jepang dijatuhi hukuman 18 bulan penjara setelah terbukti membunuh 50 hamster. · 2 ",
+      "testedAt": "2026-12-27T03:39:02.539Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 275,
+      "pageUrl": "http://localhost:3000/artikel/pria-di-jepang-dipenjara-18-bulan-gegara-bunuh-50-hamster-cda3fbcf",
+      "pageTitle": "Pria di Jepang Dipenjara 18 Bulan Gegara Bunuh 50 Hamster | KABARLOKA",
+      "pageH1": "Pria di Jepang Dipenjara 18 Bulan Gegara Bunuh 50 Hamster",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3379,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/pria-di-jepang-dipenjara-18-bulan-gegara-bunuh-50-hamster-cda3fbcf?_rsc=dwb1EX2sC5iyNAfH"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3115
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/natal-mencekam-di-gaza-bom-israel-hantam-permukiman-dekat-gereja-kelua-8b0de5c4",
+      "fullUrl": "http://localhost:3000/artikel/natal-mencekam-di-gaza-bom-israel-hantam-permukiman-dekat-gereja-kelua-8b0de5c4",
+      "linkTitle": "INTERNASIONAL Natal Mencekam di Gaza, Bom Israel Hantam Permukiman Dekat Gereja Keluarga Kudus Pada malam Natal, Israel luncurkan serangan udara terhadap sebuah blok permukiman yan",
+      "testedAt": "2026-12-27T03:39:05.638Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 254,
+      "pageUrl": "http://localhost:3000/artikel/natal-mencekam-di-gaza-bom-israel-hantam-permukiman-dekat-gereja-kelua-8b0de5c4",
+      "pageTitle": "Natal Mencekam di Gaza, Bom Israel Hantam Permukiman Dekat Gereja Keluarga Kudus | KABARLOKA",
+      "pageH1": "Natal Mencekam di Gaza, Bom Israel Hantam Permukiman Dekat Gereja Keluarga Kudus",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3246,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/natal-mencekam-di-gaza-bom-israel-hantam-permukiman-dekat-gereja-kelua-8b0de5c4?_rsc=GYGFhApJn7Ct7IMb"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3047
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/sty-beber-penyebab-utama-persija-gagal-menang-lawan-pss-951d2659",
+      "fullUrl": "http://localhost:3000/artikel/sty-beber-penyebab-utama-persija-gagal-menang-lawan-pss-951d2659",
+      "linkTitle": "OLAHRAGA STY Beber Penyebab Utama Persija Gagal Menang Lawan PSS Pelatih Persija, Shin Tae Yong, mengungkapkan penyebab imbang 2-2 melawan PSS Sleman. Ia menilai penyelesaian tim p",
+      "testedAt": "2026-12-27T03:39:08.640Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 240,
+      "pageUrl": "http://localhost:3000/artikel/sty-beber-penyebab-utama-persija-gagal-menang-lawan-pss-951d2659",
+      "pageTitle": "STY Beber Penyebab Utama Persija Gagal Menang Lawan PSS | KABARLOKA",
+      "pageH1": "STY Beber Penyebab Utama Persija Gagal Menang Lawan PSS",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 2737,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/sty-beber-penyebab-utama-persija-gagal-menang-lawan-pss-951d2659?_rsc=hrvnImfPkP6-qK8c"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3105
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/mengapa-indonesia-diseret-seret-dalam-manuver-turki-membuang-s-400-rus-e0845892",
+      "fullUrl": "http://localhost:3000/artikel/mengapa-indonesia-diseret-seret-dalam-manuver-turki-membuang-s-400-rus-e0845892",
+      "linkTitle": "INTERNASIONAL Mengapa Indonesia Diseret-seret dalam Manuver Turki Membuang S-400 Rusia demi Jet Tempur Siluman F-35 AS? Sanksi AS selalu menghantui jika Indonesia membeli senjata b",
+      "testedAt": "2026-12-27T03:39:11.790Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 226,
+      "pageUrl": "http://localhost:3000/artikel/mengapa-indonesia-diseret-seret-dalam-manuver-turki-membuang-s-400-rus-e0845892",
+      "pageTitle": "Mengapa Indonesia Diseret-seret dalam Manuver Turki Membuang S-400 Rusia demi Jet Tempur Siluman F-35 AS? | KABARLOKA",
+      "pageH1": "Mengapa Indonesia Diseret-seret dalam Manuver Turki Membuang S-400 Rusia demi Jet Tempur Siluman F-35 AS?",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 6923,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/mengapa-indonesia-diseret-seret-dalam-manuver-turki-membuang-s-400-rus-e0845892?_rsc=_Vju-3Zzjnumgv70"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3087
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/top-3-sports-persija-imbang-man-city-petik-kemenangan-b625e077",
+      "fullUrl": "http://localhost:3000/artikel/top-3-sports-persija-imbang-man-city-petik-kemenangan-b625e077",
+      "linkTitle": "OLAHRAGA Top 3 Sports: Persija Imbang, Man City Petik Kemenangan Berikut berita pilihan dunia olahraga mulai dari Persija Jakarta di Super League hingga Manchester City di Liga Ing",
+      "testedAt": "2026-12-27T03:39:14.923Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 267,
+      "pageUrl": "http://localhost:3000/artikel/top-3-sports-persija-imbang-man-city-petik-kemenangan-b625e077",
+      "pageTitle": "Top 3 Sports: Persija Imbang, Man City Petik Kemenangan | KABARLOKA",
+      "pageH1": "Top 3 Sports: Persija Imbang, Man City Petik Kemenangan",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 2534,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/top-3-sports-persija-imbang-man-city-petik-kemenangan-b625e077?_rsc=I39GkVY7XUCIIyH6"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3212
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/konsistensi-dukungan-ri-bagi-palestina-4f9e8fd2",
+      "fullUrl": "http://localhost:3000/artikel/konsistensi-dukungan-ri-bagi-palestina-4f9e8fd2",
+      "linkTitle": "INTERNASIONAL Konsistensi dukungan RI bagi Palestina \"Free Palestine!\", menjadi sebuah teriakan yang terus digaungkan dan diperjuangkan masyarakat dunia sebagai ... · 5 JAM YANG LA",
+      "testedAt": "2026-12-27T03:39:18.137Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 288,
+      "pageUrl": "http://localhost:3000/artikel/konsistensi-dukungan-ri-bagi-palestina-4f9e8fd2",
+      "pageTitle": "Konsistensi dukungan RI bagi Palestina | KABARLOKA",
+      "pageH1": "Konsistensi dukungan RI bagi Palestina",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3062,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/konsistensi-dukungan-ri-bagi-palestina-4f9e8fd2?_rsc=phjxVZQN9GDVJIL6"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3081
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/klasemen-liga-inggris-man-city-dan-brighton-tekan-arsenal-135c0abb",
+      "fullUrl": "http://localhost:3000/artikel/klasemen-liga-inggris-man-city-dan-brighton-tekan-arsenal-135c0abb",
+      "linkTitle": "OLAHRAGA Klasemen Liga Inggris: Man City dan Brighton Tekan Arsenal Manchester City dan Brighton yang memainkan laga pekan ke-17 lebih dulu berhasil memberikan tekanan pada Arsenal",
+      "testedAt": "2026-12-27T03:39:21.175Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 255,
+      "pageUrl": "http://localhost:3000/artikel/klasemen-liga-inggris-man-city-dan-brighton-tekan-arsenal-135c0abb",
+      "pageTitle": "Klasemen Liga Inggris: Man City dan Brighton Tekan Arsenal | KABARLOKA",
+      "pageH1": "Klasemen Liga Inggris: Man City dan Brighton Tekan Arsenal",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 4147,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/klasemen-liga-inggris-man-city-dan-brighton-tekan-arsenal-135c0abb?_rsc=-_p-rvU70cd6ZMGO"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3063
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/setara-salmon-ikan-kembung-jadi-pilihan-yang-baik-buat-kesehatan-otak-3cc9fa01",
+      "fullUrl": "http://localhost:3000/artikel/setara-salmon-ikan-kembung-jadi-pilihan-yang-baik-buat-kesehatan-otak-3cc9fa01",
+      "linkTitle": "GAYA HIDUP Setara Salmon, Ikan Kembung Jadi Pilihan yang Baik Buat Kesehatan Otak Ikan kembung kaya omega-3, vitamin B12, dan nutrisi penting yang membantu menjaga fungsi otak. Seb",
+      "testedAt": "2026-12-27T03:39:24.254Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 240,
+      "pageUrl": "http://localhost:3000/artikel/setara-salmon-ikan-kembung-jadi-pilihan-yang-baik-buat-kesehatan-otak-3cc9fa01",
+      "pageTitle": "Setara Salmon, Ikan Kembung Jadi Pilihan yang Baik Buat Kesehatan Otak | KABARLOKA",
+      "pageH1": "Setara Salmon, Ikan Kembung Jadi Pilihan yang Baik Buat Kesehatan Otak",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 6336,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/setara-salmon-ikan-kembung-jadi-pilihan-yang-baik-buat-kesehatan-otak-3cc9fa01?_rsc=5e_wz2xtqc3McXGZ"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3087
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/punya-pasangan-tak-jadi-jaminan-bahagia-ini-kata-studi-cc1833d9",
+      "fullUrl": "http://localhost:3000/artikel/punya-pasangan-tak-jadi-jaminan-bahagia-ini-kata-studi-cc1833d9",
+      "linkTitle": "GAYA HIDUP Punya Pasangan Tak Jadi Jaminan Bahagia, Ini Kata Studi Studi menemukan, punya pasangan tak selalu membuat seseorang lebih puas dengan kehidupannya. · 7 JAM YANG LALU",
+      "testedAt": "2026-12-27T03:39:27.340Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 250,
+      "pageUrl": "http://localhost:3000/artikel/punya-pasangan-tak-jadi-jaminan-bahagia-ini-kata-studi-cc1833d9",
+      "pageTitle": "Punya Pasangan Tak Jadi Jaminan Bahagia, Ini Kata Studi | KABARLOKA",
+      "pageH1": "Punya Pasangan Tak Jadi Jaminan Bahagia, Ini Kata Studi",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 4888,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/punya-pasangan-tak-jadi-jaminan-bahagia-ini-kata-studi-cc1833d9?_rsc=cAwzwN8-_ACLKI1p"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3073
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/militansi-army-nganjuk-kerja-part-time-dari-smp-demi-nonton-bts-749cb8d6",
+      "fullUrl": "http://localhost:3000/artikel/militansi-army-nganjuk-kerja-part-time-dari-smp-demi-nonton-bts-749cb8d6",
+      "linkTitle": "HIBURAN Militansi ARMY Nganjuk: Kerja Part-time dari SMP Demi Nonton BTS Nadia, 19 tahun, jauh-jauh dari Nganjuk demi nonton konser BTS di Jakarta. Ia berbagi kenangan dan mencari ",
+      "testedAt": "2026-12-27T03:39:30.404Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 255,
+      "pageUrl": "http://localhost:3000/artikel/militansi-army-nganjuk-kerja-part-time-dari-smp-demi-nonton-bts-749cb8d6",
+      "pageTitle": "Militansi ARMY Nganjuk: Kerja Part-time dari SMP Demi Nonton BTS | KABARLOKA",
+      "pageH1": "Militansi ARMY Nganjuk: Kerja Part-time dari SMP Demi Nonton BTS",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3962,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/militansi-army-nganjuk-kerja-part-time-dari-smp-demi-nonton-bts-749cb8d6?_rsc=fSgk_k7L5nEc3MXS"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3146
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/cerita-suami-antar-istri-ke-konser-bts-happy-wife-happy-life-9dc74706",
+      "fullUrl": "http://localhost:3000/artikel/cerita-suami-antar-istri-ke-konser-bts-happy-wife-happy-life-9dc74706",
+      "linkTitle": "HIBURAN Cerita Suami Antar Istri ke Konser BTS: Happy Wife, Happy Life Penggemar BTS, termasuk keluarga, berbondong-bondong ke Gelora Bung Karno untuk konser. Dukungan suami dan ac",
+      "testedAt": "2026-12-27T03:39:33.604Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 244,
+      "pageUrl": "http://localhost:3000/artikel/cerita-suami-antar-istri-ke-konser-bts-happy-wife-happy-life-9dc74706",
+      "pageTitle": "Cerita Suami Antar Istri ke Konser BTS: Happy Wife, Happy Life | KABARLOKA",
+      "pageH1": "Cerita Suami Antar Istri ke Konser BTS: Happy Wife, Happy Life",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 3500,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/cerita-suami-antar-istri-ke-konser-bts-happy-wife-happy-life-9dc74706?_rsc=PQ-Yfx21y0QiXcoP"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3121
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/cara-mengenali-uang-palsu-dengan-metode-3d-yang-benar-71d0159b",
+      "fullUrl": "http://localhost:3000/artikel/cara-mengenali-uang-palsu-dengan-metode-3d-yang-benar-71d0159b",
+      "linkTitle": "HUKUM Cara mengenali uang palsu dengan metode 3D yang benar Peredaran uang palsu masih menjadi salah satu hal yang perlu diwaspadai masyarakat ketika melakukan transaksi tunai. ...",
+      "testedAt": "2026-12-27T03:39:36.739Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 266,
+      "pageUrl": "http://localhost:3000/artikel/cara-mengenali-uang-palsu-dengan-metode-3d-yang-benar-71d0159b",
+      "pageTitle": "Cara mengenali uang palsu dengan metode 3D yang benar | KABARLOKA",
+      "pageH1": "Cara mengenali uang palsu dengan metode 3D yang benar",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 6289,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/cara-mengenali-uang-palsu-dengan-metode-3d-yang-benar-71d0159b?_rsc=rYEIp9D7hXNUbS85"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3154
+      },
+      "backMode": "back"
+    },
+    {
+      "mode": "android",
+      "sourcePage": "/all-article",
+      "sourceLabel": "Semua Artikel",
+      "href": "/artikel/cara-perpanjang-paspor-online-ini-syarat-dan-biayanya-59daeec1",
+      "fullUrl": "http://localhost:3000/artikel/cara-perpanjang-paspor-online-ini-syarat-dan-biayanya-59daeec1",
+      "linkTitle": "HUKUM Cara perpanjang paspor online, ini syarat dan biayanya Paspor yang masa berlakunya hampir habis perlu diganti sebelum digunakan untuk perjalanan ke luar negeri. Kini, ... · 5",
+      "testedAt": "2026-12-27T03:39:39.805Z",
+      "verdict": "LULUS",
+      "failureType": null,
+      "reason": null,
+      "httpStatus": 200,
+      "httpStatusSource": "Fetch",
+      "clickMode": "touch",
+      "clickAttempts": 1,
+      "clickTotalMs": 239,
+      "pageUrl": "http://localhost:3000/artikel/cara-perpanjang-paspor-online-ini-syarat-dan-biayanya-59daeec1",
+      "pageTitle": "Cara perpanjang paspor online, ini syarat dan biayanya | KABARLOKA",
+      "pageH1": "Cara perpanjang paspor online, ini syarat dan biayanya",
+      "pageRobots": "index, follow",
+      "articlePresent": true,
+      "articleTextLen": 7033,
+      "ldTypes": [
+        "NewsArticle"
+      ],
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2.625,
+        "touch": 5
+      },
+      "network": [
+        {
+          "status": 200,
+          "type": "Fetch",
+          "url": "http://localhost:3000/artikel/cara-perpanjang-paspor-online-ini-syarat-dan-biayanya-59daeec1?_rsc=iRrJ6pTiMZgcUFs-"
+        }
+      ],
+      "bodyAppeared": true,
+      "waitError": null,
+      "timings": {
+        "totalMs": 3081
+      },
+      "backMode": "back"
+    }
+  ]
+}
