@@ -49,3 +49,7 @@ security-audit/
 # experimental
 .vscode/
 scripts/
+
+# Folder removed from the project
+.claude/
+.verify-tmp/
